@@ -1,8 +1,6 @@
 export default async function getAllBooks() {
     const URL = "https://openlibrary.org/authors/OL7829294A/works.json?limit=10";
 
-    // const URL = "https://openlibrary.org/search.json?author=stephen+king";
-
     try {
         const response = await fetch(URL);
         
